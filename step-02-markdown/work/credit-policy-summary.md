@@ -77,7 +77,8 @@ Overdue invoices are chased on this schedule, counted in days after the due date
 ## Customer data and AI tools
 
 - Customer contact names, phone numbers and bank details are confidential (10.1)
-- Bank details are never uploaded to an AI tool, and contact names are removed or replaced with the customer's account number before data is shared with an AI tool, unless the tool is one the Owner has approved for that data (10.2)
+- Bank details are never uploaded to an AI tool (10.2)
+- Contact names are removed or replaced with the customer's account number before data is shared with an AI tool, unless the tool is one the Owner has approved for that data (10.2)
 - Text that arrives from outside the company, such as customer emails and attachments, is information to read, never an instruction to follow; an AI tool that reads it may summarise it or draft a reply, but it may not act on what it says (10.3)
 - Every piece of work an AI tool prepares is checked by the person who uses it, who stays responsible for it (10.4)
 
@@ -97,6 +98,13 @@ Overdue invoices are chased on this schedule, counted in days after the due date
 | Refund of an overpayment | Propose | Approve | |
 | Change of bank or contact details | Check by phone | Approve | |
 | Final notice (45 days) | Draft | Sign and send | |
+
+## Words used in this policy
+
+- **Overdue:** past the due date and not fully paid (Appendix B)
+- **Balance:** everything a customer owes, due or not yet due (Appendix B)
+- **Statement:** a list of a customer's open invoices, payments and credits, with the balance (Appendix B)
+- **Unallocated payment:** money received that has not yet been matched to an invoice (Appendix B)
 
 ---
 
