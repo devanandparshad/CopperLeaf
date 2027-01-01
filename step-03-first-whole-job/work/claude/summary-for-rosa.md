@@ -1,7 +1,7 @@
 # Week 44 payments: matching summary
 
 **For:** Rosa
-**Prepared:** 31 December 2026
+**As of:** Monday 2 November 2026
 **Covers:** the 42 payments in `copperleaf/payments-week-44.csv` (received 26–30 October 2026)
 **Checked against:** `copperleaf/invoices.csv` (the sales ledger) and the Credit and Collections Policy v4.0
 **Detail:** `payment-matches.csv`, one row per payment, in this folder
@@ -43,8 +43,8 @@ The last two are one pair: either the customer paid the same invoice twice, or o
 ## What is being asked of you
 
 1. **Confirm the park.** 6,375.82 stays unallocated until each item is resolved. No invoice in the ledger has been marked paid by this exercise.
-2. **Set the contact work going.** Policy 8.2 gives the Credit Controller 5 working days from receipt to ask the customer what the payment is for. These were received 26–30 October, so that window is long past; the eight items with a known customer need contacting now.
-3. **PAY-9041 first.** A payment from a name that is not a customer cannot be chased under 8.2, because there is no customer file to call. Deciding who this is, is the gate on the largest single unknown after Westgate.
+2. **Set the contact work going.** Policy 8.2 gives the Credit Controller 5 working days to ask the customer what the payment is for. Eight of the nine have a known customer. The policy does not say when the 5 days start, so that needs a person to decide. If they run from the day after receipt, the earliest deadline is today, 2 November, for PAY-9040 (received 26 October).
+3. **PAY-9041 first.** A payment from a name that is not a customer cannot be chased under 8.2, because there is no customer file to call. Someone needs to find out who the payer is before anything else can happen with this 640.00.
 4. **Note what is not a write-off.** Nothing here is proposed for write-off. If any of it later is, 7.1 requires two documented collection attempts first, and 7.2 caps the Finance Manager at 250.
 
 ## What this summary does not establish
